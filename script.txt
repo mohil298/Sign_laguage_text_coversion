@@ -1,0 +1,3 @@
+.\.venv\Scripts\python.exe -m streamlit run app.py
+.\run_app.bat
+.\.venv\Scripts\python.exe model_report.py

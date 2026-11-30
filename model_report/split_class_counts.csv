@@ -1,0 +1,100 @@
+split,class_id,sign,samples
+train,0,A,51
+train,1,B,70
+train,2,C,70
+train,3,D,70
+train,4,E,21
+train,5,F,54
+train,6,G,51
+train,7,H,63
+train,8,I,70
+train,9,J,70
+train,10,K,70
+train,11,L,70
+train,12,M,41
+train,13,N,70
+train,14,O,42
+train,15,P,70
+train,16,Q,65
+train,17,R,70
+train,18,S,9
+train,19,T,34
+train,20,U,70
+train,21,V,70
+train,22,W,70
+train,23,X,70
+train,24,Y,70
+train,25,Z,70
+train,26,Hello,70
+train,27,Done,67
+train,28,Thank You,70
+train,29,I Love you,70
+train,30,Sorry,57
+train,31,Please,57
+train,32,You are welcome.,52
+validation,0,A,11
+validation,1,B,15
+validation,2,C,15
+validation,3,D,15
+validation,4,E,5
+validation,5,F,12
+validation,6,G,11
+validation,7,H,13
+validation,8,I,15
+validation,9,J,15
+validation,10,K,15
+validation,11,L,15
+validation,12,M,9
+validation,13,N,15
+validation,14,O,9
+validation,15,P,15
+validation,16,Q,14
+validation,17,R,15
+validation,18,S,2
+validation,19,T,7
+validation,20,U,15
+validation,21,V,15
+validation,22,W,15
+validation,23,X,15
+validation,24,Y,15
+validation,25,Z,15
+validation,26,Hello,15
+validation,27,Done,14
+validation,28,Thank You,15
+validation,29,I Love you,15
+validation,30,Sorry,12
+validation,31,Please,12
+validation,32,You are welcome.,11
+test,0,A,11
+test,1,B,15
+test,2,C,15
+test,3,D,15
+test,4,E,4
+test,5,F,11
+test,6,G,11
+test,7,H,14
+test,8,I,15
+test,9,J,15
+test,10,K,15
+test,11,L,15
+test,12,M,9
+test,13,N,15
+test,14,O,9
+test,15,P,15
+test,16,Q,14
+test,17,R,15
+test,18,S,2
+test,19,T,7
+test,20,U,15
+test,21,V,15
+test,22,W,15
+test,23,X,15
+test,24,Y,15
+test,25,Z,15
+test,26,Hello,15
+test,27,Done,15
+test,28,Thank You,15
+test,29,I Love you,15
+test,30,Sorry,13
+test,31,Please,12
+test,32,You are welcome.,11

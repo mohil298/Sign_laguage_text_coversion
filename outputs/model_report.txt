@@ -1,0 +1,44 @@
+SIGN LANGUAGE MODEL TRAINING REPORT
+=============================================
+Algorithm: RandomForestClassifier
+Samples: 2849
+Features per sample: 42
+Classes: 33
+Training samples: 1994
+Validation samples: 427
+Testing samples: 428
+
+PARAMETERS
+---------------------------------------------
+bootstrap: True
+ccp_alpha: 0.0
+class_weight: None
+criterion: gini
+max_depth: None
+max_features: sqrt
+max_leaf_nodes: None
+max_samples: None
+min_impurity_decrease: 0.0
+min_samples_leaf: 1
+min_samples_split: 2
+min_weight_fraction_leaf: 0.0
+monotonic_cst: None
+n_estimators: 100
+n_jobs: -1
+oob_score: False
+random_state: 42
+verbose: 0
+warm_start: False
+
+METRICS
+---------------------------------------------
+Training: accuracy=1.000000, log_loss=0.009007, samples=1994
+Validation: accuracy=1.000000, log_loss=0.018107, samples=427
+Testing: accuracy=0.997664, log_loss=0.108021, samples=428
+
+IMPORTANT:
+The original model file does not record its original train/validation/test split.
+These metrics belong to the reproducible 70/15/15 split created by this script.
+Random Forest has no epoch-based training history; log_loss is used instead.
+The 42 feature columns are numeric input features. Their exact landmark-to-column
+mapping must be checked in the project's feature extraction code.
